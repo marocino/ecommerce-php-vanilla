@@ -1,0 +1,24 @@
+# IDE & Editors
+.vscode/
+.idea/
+*.swp
+*.swo
+*~
+.DS_Store
+
+# PHP
+vendor/
+composer.lock
+
+# Configuration locale
+mini/config.ini
+
+# Logs
+*.log
+
+# Cache
+cache/
+tmp/
+
+# OS
+Thumbs.db
